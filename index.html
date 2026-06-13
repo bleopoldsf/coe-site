@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solutions Workspace - CoE</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-logo">SW</div>
+    <a href="#" class="nav-item">
+      <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span>Home</span>
+    </a>
+    <a href="#" class="nav-item">
+      <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/></svg>
+      <span>Releases</span>
+    </a>
+    <a href="#" class="nav-item active">
+      <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+      <span>CoE</span>
+    </a>
+    <a href="#" class="nav-item">
+      <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+      <span>Demos</span>
+    </a>
+    <a href="#" class="nav-item">
+      <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+      <span>Store</span>
+    </a>
+    <a href="#" class="nav-item">
+      <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+      <span>Deals</span>
+    </a>
+    <a href="#" class="nav-item">
+      <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <span>Search</span>
+    </a>
+  </nav>
+
+  <main class="content">
+    <!-- Hero / Search Area -->
+    <div class="hero">
+      <h1>Solutions <span class="highlight">Center of Excellence</span></h1>
+      <p class="subtitle">How can I <span class="highlight">help you</span> today?</p>
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Search workstreams, sponsors, categories..." />
+        <button class="search-btn">&#10132;</button>
+      </div>
+    </div>
+
+    <!-- Mega Nav -->
+    <div class="mega-nav">
+      <button class="mega-nav-item" data-method="m1">Enable</button>
+      <button class="mega-nav-item" data-method="m2">Execute</button>
+      <button class="mega-nav-item" data-method="m3">Collaborate</button>
+      <button class="mega-nav-item" data-method="m4">Evolve</button>
+      <button class="mega-nav-item" data-method="m5">CoEasy</button>
+      <button class="mega-nav-item" data-method="resources">Resources</button>
+    </div>
+
+    <!-- Mega Dropdown Panels -->
+    <div class="mega-dropdown" id="dropdown-m1">
+      <div class="dropdown-header">
+        <h2>M1: ENABLE</h2>
+        <p>Solutions is customer-ready, every time. Solutions knows their job, our products, and how to deliver customer value.</p>
+      </div>
+      <div class="dropdown-columns">
+        <!-- Development -->
+        <div class="dropdown-col">
+          <h3>Development</h3>
+          <a href="#" class="workstream-link" data-status="in-progress">Onboarding Programs</a>
+          <a href="#" class="workstream-link" data-status="in-progress">Leader Development Programs</a>
+          <a href="#" class="workstream-link" data-status="in-progress">IC Development Programs</a>
+        </div>
+        <!-- Enablement 2.0 -->
+        <div class="dropdown-col">
+          <h3>Enablement 2.0</h3>
+          <a href="#" class="workstream-link" data-status="in-progress">AI Enablement Strategy</a>
+          <a href="#" class="workstream-link" data-status="in-progress">DMJ Skills</a>
+          <a href="#" class="workstream-link" data-status="in-progress">Product Enablement</a>
+          <a href="#" class="workstream-link" data-status="in-progress">On Release & On Demand</a>
+          <a href="#" class="workstream-link" data-status="in-progress">L3 Framework & Learning Catalog</a>
+        </div>
+        <!-- Global Events & Enablement -->
+        <div class="dropdown-col">
+          <h3>Global Events & Enablement</h3>
+          <a href="#" class="workstream-link" data-status="in-progress">Event Enablement</a>
+          <a href="#" class="workstream-link" data-status="in-progress">Event Golden Demos</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="mega-dropdown" id="dropdown-m2">
+      <div class="dropdown-header">
+        <h2>M2: EXECUTE</h2>
+        <p>Solutions delivers amazing results. AI-guided experiences and the best SE toolkit: demos, tooling, templates, and more.</p>
+      </div>
+      <div class="dropdown-columns">
+        <div class="dropdown-col">
+          <h3>Demo to Deploy Excellence</h3>
+          <a href="#" class="workstream-link" data-status="in-progress">SteerCos</a>
+          <a href="#" class="workstream-link" data-status="in-progress">Future Strategy Pilots</a>
+          <a href="#" class="workstream-link" data-status="in-progress">Foundational Demos & Platform</a>
+        </div>
+        <div class="dropdown-col">
+          <h3>Tooling</h3>
+          <a href="#" class="workstream-link" data-status="in-progress">Best in Class Tools</a>
+        </div>
+        <div class="dropdown-col">
+          <h3>Operational Excellence</h3>
+          <a href="#" class="workstream-link" data-status="paused">Project Lighthouse (Org62)</a>
+          <a href="#" class="workstream-link" data-status="in-progress">Dashboards & Analytics</a>
+          <a href="#" class="workstream-link" data-status="in-progress">SE Toolkit Usage Dashboard + AI Tools</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="mega-dropdown" id="dropdown-m3">
+      <div class="dropdown-header">
+        <h2>M3: COLLABORATE</h2>
+        <p>Solutions works seamlessly together and across. We are the connective tissue between Solutions OUs & to the rest of Salesforce.</p>
+      </div>
+      <div class="dropdown-columns">
+        <div class="dropdown-col">
+          <h3>Leadership Communities</h3>
+          <a href="#" class="workstream-link" data-status="in-progress">Exec Council</a>
+          <a href="#" class="workstream-link" data-status="in-progress">VP+ Community</a>
+          <a href="#" class="workstream-link" data-status="in-progress">All Solutions Leaders</a>
+        </div>
+        <div class="dropdown-col">
+          <h3>Stakeholder Communities & Partnerships</h3>
+          <a href="#" class="workstream-link" data-status="in-progress">BizOps & Strategy</a>
+          <a href="#" class="workstream-link" data-status="in-progress">Enablement</a>
+          <a href="#" class="workstream-link" data-status="in-progress">DET & L2O</a>
+          <a href="#" class="workstream-link" data-status="in-progress">Builder CoE x Solutions CoE</a>
+        </div>
+        <div class="dropdown-col">
+          <h3>Role Based Communities</h3>
+          <a href="#" class="workstream-link" data-status="in-progress">Architects</a>
+          <a href="#" class="workstream-link" data-status="in-progress">Distinguished SEs</a>
+          <a href="#" class="workstream-link" data-status="in-progress">AI Power Users</a>
+          <a href="#" class="workstream-link" data-status="in-progress">CMRCL Solutions Leaders</a>
+        </div>
+        <div class="dropdown-col">
+          <h3>Cross-Functional Product Alignment</h3>
+          <a href="#" class="workstream-link" data-status="in-progress">Release Readiness</a>
+          <a href="#" class="workstream-link" data-status="in-progress">Product Feedback</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="mega-dropdown" id="dropdown-m4">
+      <div class="dropdown-header">
+        <h2>M4: EVOLVE</h2>
+        <p>Solutions evolves as customer needs change. We continuously innovate & evolve to meet future business needs.</p>
+      </div>
+      <div class="dropdown-columns">
+        <div class="dropdown-col">
+          <h3>Role Evolution</h3>
+          <a href="#" class="workstream-link" data-status="in-progress">Role Evolution</a>
+          <a href="#" class="workstream-link" data-status="in-progress">Hands-on-Keyboard</a>
+          <a href="#" class="workstream-link" data-status="in-progress">Job Architecture</a>
+        </div>
+        <div class="dropdown-col">
+          <h3>Solutions G4G & Comp Design</h3>
+          <a href="#" class="workstream-link" data-status="in-progress">FY27 Comp Rollout</a>
+          <a href="#" class="workstream-link" data-status="launch-q2">FY28 G4G & Comp Design</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="mega-dropdown" id="dropdown-m5">
+      <div class="dropdown-header">
+        <h2>M5: COEASY</h2>
+        <p>Solutions &lt;&gt; Solutions CoE Partnership. Inputs & outputs are easy to find, understand, & act on.</p>
+      </div>
+      <div class="dropdown-columns">
+        <div class="dropdown-col">
+          <h3>SE First Experiences</h3>
+          <a href="#" class="workstream-link" data-status="in-progress">SE Experience SteerCo</a>
+        </div>
+        <div class="dropdown-col">
+          <h3>CoE + OU Touchpoint</h3>
+          <a href="#" class="workstream-link" data-status="in-progress">CoE + OU Touchpoint</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="mega-dropdown" id="dropdown-resources">
+      <div class="dropdown-header">
+        <h2>Resources</h2>
+        <p>Content repository for Solutions Engineers — demos, skills frameworks, enablement materials, RFP assets, and AI tools.</p>
+      </div>
+      <div class="resource-tabs">
+        <button class="resource-tab active" data-resource="demos">Demos</button>
+        <button class="resource-tab" data-resource="skills">Skills</button>
+        <button class="resource-tab" data-resource="enablement">Enablement</button>
+        <button class="resource-tab" data-resource="rfp">RFP</button>
+        <button class="resource-tab" data-resource="ai">AI</button>
+      </div>
+      <div class="resource-panel active" id="resource-demos">
+        <div class="dropdown-columns">
+          <div class="dropdown-col">
+            <h3>Golden Demos</h3>
+            <a href="#" class="resource-link" data-resource-item="golden-demo-service">Service Cloud Agent</a>
+            <a href="#" class="resource-link" data-resource-item="golden-demo-sales">Sales Cloud AI</a>
+            <a href="#" class="resource-link" data-resource-item="golden-demo-hls">Health & Life Sciences</a>
+            <a href="#" class="resource-link" data-resource-item="golden-demo-fins">Financial Services</a>
+            <a href="#" class="resource-link" data-resource-item="golden-demo-mfg">Manufacturing</a>
+          </div>
+          <div class="dropdown-col">
+            <h3>Demo Platforms</h3>
+            <a href="#" class="resource-link" data-resource-item="demo-gdo">GDO (Golden Demo Org)</a>
+            <a href="#" class="resource-link" data-resource-item="demo-sdo">SDO (Sales Demo Org)</a>
+            <a href="#" class="resource-link" data-resource-item="demo-edo">EDO (Ecosystem Demo Org)</a>
+            <a href="#" class="resource-link" data-resource-item="demo-ido">IDO (Industry Demo Org)</a>
+          </div>
+          <div class="dropdown-col">
+            <h3>Demo Tools</h3>
+            <a href="#" class="resource-link" data-resource-item="demo-brix">POC Brix</a>
+            <a href="#" class="resource-link" data-resource-item="demo-accelerators">POC Accelerators</a>
+            <a href="#" class="resource-link" data-resource-item="demo-customizable">On-Demand Customizable Orgs</a>
+            <a href="#" class="resource-link" data-resource-item="demo-gdo-box">GDO in a Box</a>
+          </div>
+        </div>
+      </div>
+      <div class="resource-panel" id="resource-skills">
+        <div class="dropdown-columns">
+          <div class="dropdown-col">
+            <h3>Discovery & Messaging</h3>
+            <a href="#" class="resource-link" data-resource-item="skill-discovery">Discovery Framework</a>
+            <a href="#" class="resource-link" data-resource-item="skill-value-selling">Value Selling Methodology</a>
+            <a href="#" class="resource-link" data-resource-item="skill-storytelling">Demo Storytelling Guide</a>
+            <a href="#" class="resource-link" data-resource-item="skill-objections">Objection Handling Playbook</a>
+          </div>
+          <div class="dropdown-col">
+            <h3>Technical Skills</h3>
+            <a href="#" class="resource-link" data-resource-item="skill-architecture">Solution Architecture Patterns</a>
+            <a href="#" class="resource-link" data-resource-item="skill-integration">Integration Best Practices</a>
+            <a href="#" class="resource-link" data-resource-item="skill-data-cloud">Data Cloud Implementation Guide</a>
+            <a href="#" class="resource-link" data-resource-item="skill-agentforce">Agentforce Builder Guide</a>
+          </div>
+          <div class="dropdown-col">
+            <h3>Certifications & Levels</h3>
+            <a href="#" class="resource-link" data-resource-item="skill-l1">L1 Product Foundations</a>
+            <a href="#" class="resource-link" data-resource-item="skill-l2">L2 Specialist Deep Dives</a>
+            <a href="#" class="resource-link" data-resource-item="skill-l3">L3 Hands-On Builder</a>
+            <a href="#" class="resource-link" data-resource-item="skill-l4">L4 Expert Practitioner</a>
+          </div>
+        </div>
+      </div>
+      <div class="resource-panel" id="resource-enablement">
+        <div class="dropdown-columns">
+          <div class="dropdown-col">
+            <h3>Release Readiness</h3>
+            <a href="#" class="resource-link" data-resource-item="enable-release-262">Release 262 Trail</a>
+            <a href="#" class="resource-link" data-resource-item="enable-3rr">3RR (Release Readiness Review)</a>
+            <a href="#" class="resource-link" data-resource-item="enable-prr">PRR (Product Readiness Review)</a>
+            <a href="#" class="resource-link" data-resource-item="enable-tre">TRE (Technical Readiness Enablement)</a>
+          </div>
+          <div class="dropdown-col">
+            <h3>Programs</h3>
+            <a href="#" class="resource-link" data-resource-item="enable-onboarding">New SE Onboarding</a>
+            <a href="#" class="resource-link" data-resource-item="enable-msl">Mastering Solutions Leadership</a>
+            <a href="#" class="resource-link" data-resource-item="enable-sea">Solutions Excellence Academy</a>
+            <a href="#" class="resource-link" data-resource-item="enable-how-i-ai">How I AI Monthly Showcase</a>
+          </div>
+          <div class="dropdown-col">
+            <h3>Events</h3>
+            <a href="#" class="resource-link" data-resource-item="enable-cko">CKO Resources</a>
+            <a href="#" class="resource-link" data-resource-item="enable-faststart">Fast Start Calls</a>
+            <a href="#" class="resource-link" data-resource-item="enable-laulima">Laulima</a>
+            <a href="#" class="resource-link" data-resource-item="enable-dreamforce">Dreamforce</a>
+          </div>
+        </div>
+      </div>
+      <div class="resource-panel" id="resource-rfp">
+        <div class="dropdown-columns">
+          <div class="dropdown-col">
+            <h3>Response Library</h3>
+            <a href="#" class="resource-link" data-resource-item="rfp-security">Security & Compliance</a>
+            <a href="#" class="resource-link" data-resource-item="rfp-platform">Platform & Architecture</a>
+            <a href="#" class="resource-link" data-resource-item="rfp-ai-ml">AI & Machine Learning</a>
+            <a href="#" class="resource-link" data-resource-item="rfp-integration">Integration & APIs</a>
+            <a href="#" class="resource-link" data-resource-item="rfp-data">Data Management & Privacy</a>
+          </div>
+          <div class="dropdown-col">
+            <h3>Templates</h3>
+            <a href="#" class="resource-link" data-resource-item="rfp-template-standard">Standard RFP Response</a>
+            <a href="#" class="resource-link" data-resource-item="rfp-template-security">Security Questionnaire</a>
+            <a href="#" class="resource-link" data-resource-item="rfp-template-technical">Technical Architecture Doc</a>
+            <a href="#" class="resource-link" data-resource-item="rfp-template-exec">Executive Summary Template</a>
+          </div>
+          <div class="dropdown-col">
+            <h3>Tools & Process</h3>
+            <a href="#" class="resource-link" data-resource-item="rfp-workflow">RFP Response Workflow</a>
+            <a href="#" class="resource-link" data-resource-item="rfp-ai-assist">AI-Assisted RFP Drafting</a>
+            <a href="#" class="resource-link" data-resource-item="rfp-review">Peer Review Checklist</a>
+            <a href="#" class="resource-link" data-resource-item="rfp-win-loss">Win/Loss Analysis Library</a>
+          </div>
+        </div>
+      </div>
+      <div class="resource-panel" id="resource-ai">
+        <div class="dropdown-columns">
+          <div class="dropdown-col">
+            <h3>Approved Tools</h3>
+            <a href="#" class="resource-link" data-resource-item="ai-cursor">Cursor (IDE)</a>
+            <a href="#" class="resource-link" data-resource-item="ai-claude">Claude Code & Desktop</a>
+            <a href="#" class="resource-link" data-resource-item="ai-meshmesh">MeshMesh</a>
+            <a href="#" class="resource-link" data-resource-item="ai-replit">Replit (Pilot)</a>
+            <a href="#" class="resource-link" data-resource-item="ai-codex">Codex (Pilot)</a>
+          </div>
+          <div class="dropdown-col">
+            <h3>Workflows & Skills</h3>
+            <a href="#" class="resource-link" data-resource-item="ai-demo-build">Demo Build Acceleration</a>
+            <a href="#" class="resource-link" data-resource-item="ai-rfp-drafting">RFP Response Drafting</a>
+            <a href="#" class="resource-link" data-resource-item="ai-code-review">Code Review & POC Setup</a>
+            <a href="#" class="resource-link" data-resource-item="ai-customer-research">Customer Research & Prep</a>
+            <a href="#" class="resource-link" data-resource-item="ai-content-gen">Content Generation</a>
+          </div>
+          <div class="dropdown-col">
+            <h3>Getting Started</h3>
+            <a href="#" class="resource-link" data-resource-item="ai-setup">One-Command Setup Script</a>
+            <a href="#" class="resource-link" data-resource-item="ai-mcp">MCP Server Configuration</a>
+            <a href="#" class="resource-link" data-resource-item="ai-github">GitHub EMU Access</a>
+            <a href="#" class="resource-link" data-resource-item="ai-levels">AI Levels 1–2 (Required)</a>
+            <a href="#" class="resource-link" data-resource-item="ai-power-users">Power User Community</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Detail Panel - Full Page -->
+    <div class="detail-panel" id="detailPanel">
+      <div class="detail-page-wrapper">
+        <button class="detail-close" id="detailClose">&larr; Back to CoE</button>
+        <div class="detail-content" id="detailContent"></div>
+      </div>
+    </div>
+
+    <!-- Search Results -->
+    <div class="search-results" id="searchResults"></div>
+
+  </main>
+
+  <script src="data.js"></script>
+  <script src="deliverables.js"></script>
+  <script src="resources.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
